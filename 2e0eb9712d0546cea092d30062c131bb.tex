@@ -1,0 +1,422 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\newenvironment{Shaded}{}{}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.49,0.56,0.16}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\BuiltInTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{#1}}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.53,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.56,0.13,0.00}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.73,0.13,0.13}{\textit{#1}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{1.00,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.25,0.63,0.44}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.02,0.16,0.49}{#1}}
+\newcommand{\ImportTok}[1]{\textcolor[rgb]{0.00,0.50,0.00}{\textbf{#1}}}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.40,0.40,0.40}{#1}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.00,0.44,0.13}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.74,0.48,0.00}{#1}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.73,0.40,0.53}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.10,0.09,0.49}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.25,0.44,0.63}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.38,0.63,0.69}{\textbf{\textit{#1}}}}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same} % disable monospaced font for URLs
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{6ec3768d-ecfa-4d9c-8c35-2a5860c6be90}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#1. Cree tres variables numéricas y realice: suma, resta, multiplicación y división. Muestre los }
+\CommentTok{\#resultados en pantalla con print()}
+
+\CommentTok{\# Definición de tres variables numéricas}
+\NormalTok{a }\OperatorTok{=} \DecValTok{10}          \CommentTok{\# Primera variable}
+\NormalTok{b }\OperatorTok{=} \DecValTok{5}           \CommentTok{\# Segunda variable}
+\NormalTok{c }\OperatorTok{=} \DecValTok{2}           \CommentTok{\# Tercera variable}
+
+\CommentTok{\# Operaciones básicas}
+\NormalTok{suma }\OperatorTok{=}\NormalTok{ a }\OperatorTok{+}\NormalTok{ b }\OperatorTok{+}\NormalTok{ c                }\CommentTok{\# Suma de las tres variables}
+\NormalTok{resta }\OperatorTok{=}\NormalTok{ a }\OperatorTok{{-}}\NormalTok{ b }\OperatorTok{{-}}\NormalTok{ c               }\CommentTok{\# Resta secuencial}
+\NormalTok{multiplicacion }\OperatorTok{=}\NormalTok{ a }\OperatorTok{*}\NormalTok{ b }\OperatorTok{*}\NormalTok{ c      }\CommentTok{\# Multiplicación de las tres}
+\NormalTok{division }\OperatorTok{=}\NormalTok{ a }\OperatorTok{/}\NormalTok{ b                }\CommentTok{\# División entre a y b}
+
+\CommentTok{\# Mostrar resultados en pantalla}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Suma:"}\NormalTok{, suma)                    }\CommentTok{\# Imprime resultado de la suma}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Resta:"}\NormalTok{, resta)                  }\CommentTok{\# Imprime resultado de la resta}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Multiplicación:"}\NormalTok{, multiplicacion) }\CommentTok{\# Imprime resultado de la multiplicación}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"División:"}\NormalTok{, division)            }\CommentTok{\# Imprime resultado de la división}
+
+
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Suma: 17
+Resta: 3
+Multiplicación: 100
+División: 2.0
+\end{verbatim}
+
+\hypertarget{3588fcae-65c7-4344-8b5c-a684026adb53}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#2. Defina dos variables base y altura. Callcule el área de un tirangulo }
+\CommentTok{\# usando la ecuación área = base*altura/2}
+
+\CommentTok{\# Definición de variables geométricas}
+\NormalTok{base }\OperatorTok{=} \DecValTok{8}        \CommentTok{\# Base del triángulo}
+\NormalTok{altura }\OperatorTok{=} \DecValTok{5}      \CommentTok{\# Altura del triángulo}
+
+\CommentTok{\# Cálculo del área usando la fórmula A = (base * altura) / 2}
+\NormalTok{area }\OperatorTok{=}\NormalTok{ (base }\OperatorTok{*}\NormalTok{ altura) }\OperatorTok{/} \DecValTok{2}     \CommentTok{\# Aplicación directa de la ecuación}
+
+\CommentTok{\# Mostrar resultado en pantalla}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"El área del triángulo es:"}\NormalTok{, area)   }\CommentTok{\# Imprime el valor calculado}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+El área del triángulo es: 20.0
+\end{verbatim}
+
+\hypertarget{b1cf07b6-62eb-4f53-9bbc-ad15768c466a}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#3. Crea una variable radio con valor 5 y calcula el área de un}
+\CommentTok{\# círculo usando la fórmula A = pi*r\^{}2 (usar math.pi)}
+\ImportTok{import}\NormalTok{ math                 }\CommentTok{\# Importa la librería matemática para usar pi}
+
+\CommentTok{\# Definición del radio}
+\NormalTok{radio }\OperatorTok{=} \DecValTok{5}                   \CommentTok{\# Radio del círculo}
+
+\CommentTok{\# Cálculo del área usando A = π * r\^{}2}
+\NormalTok{area }\OperatorTok{=}\NormalTok{ math.pi }\OperatorTok{*}\NormalTok{ radio}\OperatorTok{**}\DecValTok{2}   \CommentTok{\# radio**2 equivale a r\^{}2}
+
+\CommentTok{\# Mostrar resultado en pantalla}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"El área del círculo es:"}\NormalTok{, area)   }\CommentTok{\# Imprime el área calculada}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+El área del círculo es: 78.53981633974483
+\end{verbatim}
+
+\hypertarget{ee07847e-1339-40c5-97d9-9a94ab3bef74}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#4. Importe NumPy y cree un arreglo con los números del 1 al 10.}
+\CommentTok{\# Calcule y muestre la suma, el promedio y el valor máximo}
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                 }\CommentTok{\# Importa la librería NumPy}
+
+\CommentTok{\# Crear arreglo del 1 al 10}
+\NormalTok{arreglo }\OperatorTok{=}\NormalTok{ np.arange(}\DecValTok{1}\NormalTok{, }\DecValTok{11}\NormalTok{)         }\CommentTok{\# Genera valores desde 1 hasta 10}
+
+\CommentTok{\# Cálculos estadísticos básicos}
+\NormalTok{suma }\OperatorTok{=}\NormalTok{ np.}\BuiltInTok{sum}\NormalTok{(arreglo)             }\CommentTok{\# Calcula la suma de los elementos}
+\NormalTok{promedio }\OperatorTok{=}\NormalTok{ np.mean(arreglo)        }\CommentTok{\# Calcula el promedio}
+\NormalTok{maximo }\OperatorTok{=}\NormalTok{ np.}\BuiltInTok{max}\NormalTok{(arreglo)           }\CommentTok{\# Obtiene el valor máximo}
+
+\CommentTok{\# Mostrar resultados}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Arreglo:"}\NormalTok{, arreglo)         }\CommentTok{\# Imprime el arreglo completo}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Suma:"}\NormalTok{, suma)               }\CommentTok{\# Imprime la suma}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Promedio:"}\NormalTok{, promedio)       }\CommentTok{\# Imprime el promedio}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Valor máximo:"}\NormalTok{, maximo)     }\CommentTok{\# Imprime el valor máximo}
+
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Arreglo: [ 1  2  3  4  5  6  7  8  9 10]
+Suma: 55
+Promedio: 5.5
+Valor máximo: 10
+\end{verbatim}
+
+\hypertarget{dd600653-fbb5-41e4-9bde-b9352317fc72}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#5. Grafique una línea que represente la función v = x\^{}2 para }
+\CommentTok{\# valores de x de {-}10 a 10 }
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                  }\CommentTok{\# Librería para cálculo numérico}
+\ImportTok{import}\NormalTok{ matplotlib.pyplot }\ImportTok{as}\NormalTok{ plt     }\CommentTok{\# Librería para graficar}
+
+\CommentTok{\# Crear vector de valores desde {-}10 hasta 10}
+\NormalTok{x }\OperatorTok{=}\NormalTok{ np.linspace(}\OperatorTok{{-}}\DecValTok{10}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{100}\NormalTok{)       }\CommentTok{\# 100 puntos en el intervalo}
+
+\CommentTok{\# Definir función v = x\^{}2}
+\NormalTok{v }\OperatorTok{=}\NormalTok{ x}\OperatorTok{**}\DecValTok{2}                            \CommentTok{\# Elevación al cuadrado elemento a elemento}
+
+\CommentTok{\# Crear gráfica}
+\NormalTok{plt.plot(x, v)                      }\CommentTok{\# Dibuja la curva}
+\NormalTok{plt.title(}\StringTok{"Gráfica de v = x\^{}2"}\NormalTok{)     }\CommentTok{\# Título de la gráfica}
+\NormalTok{plt.xlabel(}\StringTok{"x"}\NormalTok{)                     }\CommentTok{\# Etiqueta eje X}
+\NormalTok{plt.ylabel(}\StringTok{"v"}\NormalTok{)                     }\CommentTok{\# Etiqueta eje Y}
+\NormalTok{plt.grid(}\VariableTok{True}\NormalTok{)                      }\CommentTok{\# Activa la cuadrícula}
+
+\CommentTok{\# Mostrar gráfica}
+\NormalTok{plt.show()                          }\CommentTok{\# Presenta la figura en pantalla}
+\end{Highlighting}
+\end{Shaded}
+
+\includegraphics{vertopal_2e0eb9712d0546cea092d30062c131bb/7548bd67467b38ab7f3738f5da040d89fbaaab5e.png}
+
+\hypertarget{9fd221f2-717b-4031-a349-a72702351a5f}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#6. Grafique una línea que represente la función y = x\^{}2 + 2x +4}
+\CommentTok{\# para valores de x de {-}10 a 10 }
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                  }\CommentTok{\# Librería para manejo numérico}
+\ImportTok{import}\NormalTok{ matplotlib.pyplot }\ImportTok{as}\NormalTok{ plt     }\CommentTok{\# Librería para graficación}
+
+\CommentTok{\# Crear vector de valores entre {-}10 y 10}
+\NormalTok{x }\OperatorTok{=}\NormalTok{ np.linspace(}\OperatorTok{{-}}\DecValTok{10}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{100}\NormalTok{)       }\CommentTok{\# 100 puntos en el intervalo}
+
+\CommentTok{\# Definir función cuadrática y = x\^{}2 + 2x + 4}
+\NormalTok{y }\OperatorTok{=}\NormalTok{ x}\OperatorTok{**}\DecValTok{2} \OperatorTok{+} \DecValTok{2}\OperatorTok{*}\NormalTok{x }\OperatorTok{+} \DecValTok{4}                 \CommentTok{\# Operaciones elemento a elemento}
+
+\CommentTok{\# Graficar la función}
+\NormalTok{plt.plot(x, y)                      }\CommentTok{\# Dibuja la curva}
+\NormalTok{plt.title(}\StringTok{"Gráfica de y = x\^{}2 + 2x + 4"}\NormalTok{)  }\CommentTok{\# Título}
+\NormalTok{plt.xlabel(}\StringTok{"x"}\NormalTok{)                     }\CommentTok{\# Etiqueta eje X}
+\NormalTok{plt.ylabel(}\StringTok{"y"}\NormalTok{)                     }\CommentTok{\# Etiqueta eje Y}
+\NormalTok{plt.grid(}\VariableTok{True}\NormalTok{)                      }\CommentTok{\# Activa cuadrícula}
+
+\CommentTok{\# Mostrar gráfica}
+\NormalTok{plt.show()                          }\CommentTok{\# Presenta la figura}
+\end{Highlighting}
+\end{Shaded}
+
+\includegraphics{vertopal_2e0eb9712d0546cea092d30062c131bb/32071721aef0c3d6ec233981f3a18aed9b1a8117.png}
+
+\hypertarget{58aadf8e-8c13-47e2-b76c-6c4d2bedb615}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#7. Cree una lista con las temperaturas diarias de una semana }
+\CommentTok{\# (valores reales o inventados). Calcule la temperatura media y}
+\CommentTok{\# grafica las temperaturas en un diagrama de barras}
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                      }\CommentTok{\# Librería para cálculo numérico}
+\ImportTok{import}\NormalTok{ matplotlib.pyplot }\ImportTok{as}\NormalTok{ plt         }\CommentTok{\# Librería para graficar}
+
+\CommentTok{\# Lista de temperaturas diarias (°C) de una semana}
+\NormalTok{temperaturas }\OperatorTok{=}\NormalTok{ [}\FloatTok{22.5}\NormalTok{, }\FloatTok{24.0}\NormalTok{, }\FloatTok{23.8}\NormalTok{, }\FloatTok{25.2}\NormalTok{, }\FloatTok{21.9}\NormalTok{, }\FloatTok{20.5}\NormalTok{, }\FloatTok{23.0}\NormalTok{]  }\CommentTok{\# Datos ejemplo}
+
+\CommentTok{\# Cálculo de la temperatura media}
+\NormalTok{media }\OperatorTok{=}\NormalTok{ np.mean(temperaturas)           }\CommentTok{\# Promedio de la semana}
+
+\CommentTok{\# Crear lista de días}
+\NormalTok{dias }\OperatorTok{=}\NormalTok{ [}\StringTok{"Lun"}\NormalTok{, }\StringTok{"Mar"}\NormalTok{, }\StringTok{"Mié"}\NormalTok{, }\StringTok{"Jue"}\NormalTok{, }\StringTok{"Vie"}\NormalTok{, }\StringTok{"Sáb"}\NormalTok{, }\StringTok{"Dom"}\NormalTok{]   }\CommentTok{\# Etiquetas eje X}
+
+\CommentTok{\# Mostrar temperatura media}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Temperatura media semanal:"}\NormalTok{, media, }\StringTok{"°C"}\NormalTok{)}
+
+\CommentTok{\# Crear diagrama de barras}
+\NormalTok{plt.bar(dias, temperaturas)             }\CommentTok{\# Gráfica de barras}
+\NormalTok{plt.title(}\StringTok{"Temperaturas Diarias de la Semana"}\NormalTok{)  }\CommentTok{\# Título}
+\NormalTok{plt.xlabel(}\StringTok{"Días"}\NormalTok{)                      }\CommentTok{\# Etiqueta eje X}
+\NormalTok{plt.ylabel(}\StringTok{"Temperatura (°C)"}\NormalTok{)          }\CommentTok{\# Etiqueta eje Y}
+\NormalTok{plt.grid(axis}\OperatorTok{=}\StringTok{\textquotesingle{}y\textquotesingle{}}\NormalTok{)                      }\CommentTok{\# Cuadrícula solo en eje Y}
+
+\CommentTok{\# Mostrar gráfica}
+\NormalTok{plt.show()                              }\CommentTok{\# Presenta la figura}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Temperatura media semanal: 22.985714285714288 °C
+\end{verbatim}
+
+\includegraphics{vertopal_2e0eb9712d0546cea092d30062c131bb/9fb9062dfb42ddf371ed921317884b611662229c.png}
+
+\hypertarget{45c708f3-7015-42d5-aaf6-5f816be4e0dd}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#8. Usando NumPy cree un arreglo con los números del 1 al 10. Calcule y muestre}
+\CommentTok{\# la suma y el promedio de los valores usando valores de NumPy}
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                 }\CommentTok{\# Importa la librería NumPy}
+
+\CommentTok{\# Crear arreglo con valores del 1 al 10}
+\NormalTok{arreglo }\OperatorTok{=}\NormalTok{ np.arange(}\DecValTok{1}\NormalTok{, }\DecValTok{11}\NormalTok{)         }\CommentTok{\# Genera números desde 1 hasta 10}
+
+\CommentTok{\# Cálculos usando funciones de NumPy}
+\NormalTok{suma }\OperatorTok{=}\NormalTok{ np.}\BuiltInTok{sum}\NormalTok{(arreglo)             }\CommentTok{\# Calcula la suma total}
+\NormalTok{promedio }\OperatorTok{=}\NormalTok{ np.mean(arreglo)        }\CommentTok{\# Calcula el promedio}
+
+\CommentTok{\# Mostrar resultados}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Arreglo:"}\NormalTok{, arreglo)         }\CommentTok{\# Imprime el arreglo}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Suma:"}\NormalTok{, suma)               }\CommentTok{\# Imprime la suma}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Promedio:"}\NormalTok{, promedio)       }\CommentTok{\# Imprime el promedio}
+\end{Highlighting}
+\end{Shaded}
+
+\hypertarget{d901d944-4463-4da7-b85f-6c5c7ed3ba70}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#9. Importe Matplotlib y cree un vector con valores de 0 a 10.}
+\CommentTok{\# Genere un segundo vector con el cuadrado de esos valores. }
+\CommentTok{\# Grafíquelos como una línea y agrega título, nombre de ejes y }
+\CommentTok{\# colores a la línea }
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                      }\CommentTok{\# Librería para cálculo numérico}
+\ImportTok{import}\NormalTok{ matplotlib.pyplot }\ImportTok{as}\NormalTok{ plt         }\CommentTok{\# Librería para graficar}
+
+\CommentTok{\# Crear vector de 0 a 10}
+\NormalTok{x }\OperatorTok{=}\NormalTok{ np.linspace(}\DecValTok{0}\NormalTok{, }\DecValTok{10}\NormalTok{, }\DecValTok{100}\NormalTok{)             }\CommentTok{\# 100 puntos en el intervalo}
+
+\CommentTok{\# Crear segundo vector con el cuadrado}
+\NormalTok{y }\OperatorTok{=}\NormalTok{ x}\OperatorTok{**}\DecValTok{2}                                \CommentTok{\# Elevar al cuadrado elemento a elemento}
+
+\CommentTok{\# Graficar línea con color}
+\NormalTok{plt.plot(x, y, color}\OperatorTok{=}\StringTok{\textquotesingle{}red\textquotesingle{}}\NormalTok{)             }\CommentTok{\# Línea roja}
+
+\CommentTok{\# Configuración de la gráfica}
+\NormalTok{plt.title(}\StringTok{"Gráfica de y = x\^{}2"}\NormalTok{)         }\CommentTok{\# Título}
+\NormalTok{plt.xlabel(}\StringTok{"Valores de x"}\NormalTok{)              }\CommentTok{\# Nombre eje X}
+\NormalTok{plt.ylabel(}\StringTok{"Valores de y"}\NormalTok{)              }\CommentTok{\# Nombre eje Y}
+\NormalTok{plt.grid(}\VariableTok{True}\NormalTok{)                          }\CommentTok{\# Activar cuadrícula}
+
+\CommentTok{\# Mostrar gráfica}
+\NormalTok{plt.show()                              }\CommentTok{\# Presentar figura}
+\end{Highlighting}
+\end{Shaded}
+
+\includegraphics{vertopal_2e0eb9712d0546cea092d30062c131bb/079f8f4394459e875fd6ccb36585fcc5a78b23a2.png}
+
+\hypertarget{caae56f4-d6b2-4571-b95f-a05ed83fbfc2}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#10. Usando NumPy, cree un vector con 50 valores igualmente espaciados}
+\CommentTok{\# entre 0 y 5. Calcule para cada valor del vector el resultado}
+\CommentTok{\# de la operación y = 3x\^{}2 + 2x + 1}
+
+\ImportTok{import}\NormalTok{ numpy }\ImportTok{as}\NormalTok{ np                         }\CommentTok{\# Importa la librería NumPy}
+
+\CommentTok{\# Crear vector con 50 valores igualmente espaciados entre 0 y 5}
+\NormalTok{x }\OperatorTok{=}\NormalTok{ np.linspace(}\DecValTok{0}\NormalTok{, }\DecValTok{5}\NormalTok{, }\DecValTok{50}\NormalTok{)                  }\CommentTok{\# 50 puntos en el intervalo [0,5]}
+
+\CommentTok{\# Calcular la operación y = 3x\^{}2 + 2x + 1}
+\NormalTok{y }\OperatorTok{=} \DecValTok{3}\OperatorTok{*}\NormalTok{x}\OperatorTok{**}\DecValTok{2} \OperatorTok{+} \DecValTok{2}\OperatorTok{*}\NormalTok{x }\OperatorTok{+} \DecValTok{1}                       \CommentTok{\# Operación elemento a elemento}
+
+\CommentTok{\# Mostrar resultados}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"Vector x:}\CharTok{\textbackslash{}n}\StringTok{"}\NormalTok{, x)                    }\CommentTok{\# Imprime valores de x}
+\BuiltInTok{print}\NormalTok{(}\StringTok{"}\CharTok{\textbackslash{}n}\StringTok{Vector y:}\CharTok{\textbackslash{}n}\StringTok{"}\NormalTok{, y)                  }\CommentTok{\# Imprime resultados calculados}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+Vector x:
+ [0.         0.10204082 0.20408163 0.30612245 0.40816327 0.51020408
+ 0.6122449  0.71428571 0.81632653 0.91836735 1.02040816 1.12244898
+ 1.2244898  1.32653061 1.42857143 1.53061224 1.63265306 1.73469388
+ 1.83673469 1.93877551 2.04081633 2.14285714 2.24489796 2.34693878
+ 2.44897959 2.55102041 2.65306122 2.75510204 2.85714286 2.95918367
+ 3.06122449 3.16326531 3.26530612 3.36734694 3.46938776 3.57142857
+ 3.67346939 3.7755102  3.87755102 3.97959184 4.08163265 4.18367347
+ 4.28571429 4.3877551  4.48979592 4.59183673 4.69387755 4.79591837
+ 4.89795918 5.        ]
+
+Vector y:
+ [ 1.          1.23531862  1.5331112   1.89337776  2.31611828  2.80133278
+  3.34902124  3.95918367  4.63182007  5.36693045  6.16451479  7.02457309
+  7.94710537  8.93211162  9.97959184 11.08954602 12.26197418 13.4968763
+ 14.79425239 16.15410246 17.57642649 19.06122449 20.60849646 22.2182424
+ 23.89046231 25.62515618 27.42232403 29.28196585 31.20408163 33.18867139
+ 35.23573511 37.3452728  39.51728446 41.7517701  44.0487297  46.40816327
+ 48.8300708  51.31445231 53.86130779 56.47063723 59.14244065 61.87671803
+ 64.67346939 67.53269471 70.454394   73.43856726 76.48521449 79.59433569
+ 82.76593086 86.        ]
+\end{verbatim}
+
+\hypertarget{cd3ab284-ebe8-481c-954b-c090eaabeaf9}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+
+\end{Highlighting}
+\end{Shaded}
+
+
+\end{document}
